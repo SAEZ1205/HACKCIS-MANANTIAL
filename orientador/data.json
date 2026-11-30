@@ -13,7 +13,22 @@
       "cursos": "Matemática; Inglés",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 4302,
-      "afin": false
+      "afin": false,
+      "descripcion": "Diseñas sistemas de información para solucionar problemas de empresas y personas; combinas programación, bases de datos, redes y gestión.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Ingeniería de Sistemas",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        },
+        {
+          "name": "UNMSM · Lima",
+          "program": "Ingeniería de Sistemas",
+          "url": "https://admision.unmsm.edu.pe/WebsiteExa_20232/H.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C02",
@@ -28,7 +43,16 @@
       "cursos": "Matemática; Ciencia y Tecnología",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3997,
-      "afin": true
+      "afin": true,
+      "descripcion": "Analizas grandes conjuntos de datos con estadística y programación para identificar patrones y apoyar decisiones.",
+      "opciones": [
+        {
+          "name": "UTEC · Lima",
+          "program": "Ciencia de Datos e Inteligencia Artificial",
+          "url": "https://utec.edu.pe/carreras/ciencia-de-datos-e-inteligencia-artificial",
+          "kind": "Programa afín"
+        }
+      ]
     },
     {
       "id": "C03",
@@ -43,7 +67,16 @@
       "cursos": "Matemática; Inglés",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 4302,
-      "afin": true
+      "afin": true,
+      "descripcion": "Diseñas, programas, pruebas y mantienes aplicaciones y sistemas digitales trabajando en equipo.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Ingeniería de Software",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C04",
@@ -58,7 +91,16 @@
       "cursos": "Matemática; Inglés",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 4302,
-      "afin": true
+      "afin": true,
+      "descripcion": "Proteges sistemas y datos, investigas incidentes y mejoras la seguridad de la infraestructura digital.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Ingeniería de Ciberseguridad",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C05",
@@ -73,7 +115,16 @@
       "cursos": "Matemática; Ciencia y Tecnología",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3689,
-      "afin": false
+      "afin": false,
+      "descripcion": "Diseñas circuitos, sensores y dispositivos electrónicos para automatizar procesos o comunicar equipos.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Ingeniería Electrónica",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C06",
@@ -88,7 +139,16 @@
       "cursos": "Matemática; Ciencia y Tecnología",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3730,
-      "afin": false
+      "afin": false,
+      "descripcion": "Mejoras procesos, tiempos, calidad y recursos en fábricas y organizaciones mediante análisis y planificación.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Ingeniería Industrial",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C07",
@@ -103,7 +163,16 @@
       "cursos": "Matemática; Ciencia y Tecnología",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3829,
-      "afin": false
+      "afin": false,
+      "descripcion": "Diseñas y supervisas obras como edificios, carreteras y puentes, utilizando planos, cálculos y materiales.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Ingeniería Civil",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C08",
@@ -118,7 +187,16 @@
       "cursos": "Matemática; Ciencia y Tecnología",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3912,
-      "afin": false
+      "afin": false,
+      "descripcion": "Diseñas y mantienes máquinas y sistemas mecánicos; estudias energía, movimiento y fabricación.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Ingeniería Mecánica",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C09",
@@ -133,7 +211,16 @@
       "cursos": "Ciencia y Tecnología; Matemática",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 2940,
-      "afin": true
+      "afin": true,
+      "descripcion": "Diseñas soluciones para la gestión del agua, residuos, contaminación y conservación de recursos naturales.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Ingeniería Ambiental",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C10",
@@ -148,7 +235,16 @@
       "cursos": "Matemática; Ciencia y Tecnología",
       "requisitos": "Secundaria completa; examen de admisión; examen médico para prácticas",
       "salario": 4100,
-      "afin": false
+      "afin": false,
+      "descripcion": "Planificas la extracción de minerales considerando geología, operaciones, seguridad y ambiente.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Ingeniería de Minas",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C11",
@@ -163,7 +259,16 @@
       "cursos": "Ciencia y Tecnología; Comunicación",
       "requisitos": "Secundaria completa; examen de admisión muy competitivo",
       "salario": 6408,
-      "afin": false
+      "afin": false,
+      "descripcion": "Estudias el cuerpo humano y las enfermedades para prevenirlas, diagnosticarlas y tratarlas mediante formación clínica supervisada.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Medicina Humana",
+          "url": "https://admision.unmsm.edu.pe/Website20262/E/E.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C12",
@@ -178,7 +283,16 @@
       "cursos": "Ciencia y Tecnología; Comunicación",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3422,
-      "afin": false
+      "afin": false,
+      "descripcion": "Cuidas pacientes, promueves la salud y colaboras con equipos sanitarios en diferentes etapas de la vida.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Enfermería",
+          "url": "https://occaa.unmsm.edu.pe/acreditacion-nacional",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C13",
@@ -193,7 +307,16 @@
       "cursos": "Comunicación; Ciencias Sociales",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 2702,
-      "afin": false
+      "afin": false,
+      "descripcion": "Estudias el comportamiento y los procesos mentales, con aplicaciones clínicas, educativas y organizacionales.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Psicología",
+          "url": "https://admision.unmsm.edu.pe/Website20262/E/E.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C14",
@@ -208,7 +331,16 @@
       "cursos": "Ciencia y Tecnología",
       "requisitos": "Secundaria completa; examen de admisión; costo de instrumental",
       "salario": 3599,
-      "afin": false
+      "afin": false,
+      "descripcion": "Previenes y tratas problemas de salud bucal; combinas anatomía, precisión manual y atención a pacientes.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Odontología",
+          "url": "https://occaa.unmsm.edu.pe/acreditacion-nacional",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C15",
@@ -223,7 +355,22 @@
       "cursos": "Ciencia y Tecnología",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3326,
-      "afin": false
+      "afin": false,
+      "descripcion": "Estudias alimentos, metabolismo y alimentación para promover la salud de personas y comunidades.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Nutrición",
+          "url": "https://occaa.unmsm.edu.pe/acreditacion-nacional",
+          "kind": "Oferta publicada"
+        },
+        {
+          "name": "UNSA · Arequipa",
+          "program": "Ciencias de la Nutrición",
+          "url": "https://admision.unsa.edu.pe/escuela/ciencias-de-la-nutricion/",
+          "kind": "Programa afín"
+        }
+      ]
     },
     {
       "id": "C16",
@@ -238,7 +385,16 @@
       "cursos": "Matemática; Comunicación",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3114,
-      "afin": false
+      "afin": false,
+      "descripcion": "Organizas recursos, equipos y estrategias para alcanzar los objetivos de una organización.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Administración",
+          "url": "https://admision.unmsm.edu.pe/WebsiteCobertura20242/O.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C17",
@@ -253,7 +409,16 @@
       "cursos": "Matemática",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 2472,
-      "afin": false
+      "afin": false,
+      "descripcion": "Registras y analizas operaciones financieras, impuestos, auditorías y presupuestos.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Contabilidad",
+          "url": "https://admision.unmsm.edu.pe/Website20252Especial/F.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C18",
@@ -268,7 +433,16 @@
       "cursos": "Matemática; Ciencias Sociales",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3892,
-      "afin": false
+      "afin": false,
+      "descripcion": "Analizas decisiones económicas, mercados y políticas mediante matemáticas, estadística y teoría económica.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Economía",
+          "url": "https://admision.unmsm.edu.pe/Website20252Especial/F.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C19",
@@ -283,7 +457,16 @@
       "cursos": "Comunicación; Arte y Cultura",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3472,
-      "afin": false
+      "afin": false,
+      "descripcion": "Investigas necesidades de consumidores y desarrollas estrategias comerciales, campañas y marcas.",
+      "opciones": [
+        {
+          "name": "UPC · Lima",
+          "program": "Administración y Marketing",
+          "url": "https://pregrado.upc.edu.pe/landings/carreras/administracion-y-marketing/",
+          "kind": "Programa afín"
+        }
+      ]
     },
     {
       "id": "C20",
@@ -298,7 +481,22 @@
       "cursos": "Inglés; Matemática",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 2945,
-      "afin": false
+      "afin": false,
+      "descripcion": "Gestionas comercio exterior, mercados internacionales, logística y operaciones comerciales entre países.",
+      "opciones": [
+        {
+          "name": "UPC · Lima",
+          "program": "Administración y Negocios Internacionales",
+          "url": "https://pregrado.upc.edu.pe/facultad-de-negocios/administracion-y-negocios-internacionales/malla-curricular/",
+          "kind": "Programa afín"
+        },
+        {
+          "name": "UNMSM · Lima",
+          "program": "Administración de Negocios Internacionales",
+          "url": "https://admision.unmsm.edu.pe/Website20262/D/D.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C21",
@@ -313,7 +511,16 @@
       "cursos": "Comunicación; Ciencias Sociales",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 3903,
-      "afin": false
+      "afin": false,
+      "descripcion": "Interpretas normas, investigas casos y desarrollas argumentos para resolver conflictos jurídicos.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Derecho",
+          "url": "https://admision.unmsm.edu.pe/Website20242/D.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C22",
@@ -328,7 +535,16 @@
       "cursos": "Comunicación; Arte y Cultura",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 2979,
-      "afin": false
+      "afin": false,
+      "descripcion": "Creas mensajes para distintos públicos mediante periodismo, producción audiovisual y comunicación digital.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Comunicación Social",
+          "url": "https://admision.unmsm.edu.pe/Website20242/D.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C23",
@@ -343,7 +559,16 @@
       "cursos": "Comunicación; Ciencias Sociales",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 1990,
-      "afin": false
+      "afin": false,
+      "descripcion": "Diseñas experiencias de aprendizaje y acompañas el desarrollo de estudiantes mediante pedagogía y didáctica.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Educación Secundaria",
+          "url": "https://admision.unmsm.edu.pe/Website20242/D.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C24",
@@ -358,7 +583,16 @@
       "cursos": "Ciencias Sociales; Comunicación",
       "requisitos": "Secundaria completa; examen de admisión",
       "salario": 2820,
-      "afin": false
+      "afin": false,
+      "descripcion": "Trabajas con personas y comunidades para mejorar su acceso a derechos, servicios y programas sociales.",
+      "opciones": [
+        {
+          "name": "UNMSM · Lima",
+          "program": "Trabajo Social",
+          "url": "https://admision.unmsm.edu.pe/Website20242/D.html",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C25",
@@ -373,7 +607,16 @@
       "cursos": "Arte y Cultura; Matemática",
       "requisitos": "Secundaria completa; examen de admisión y de aptitud",
       "salario": 2932,
-      "afin": false
+      "afin": false,
+      "descripcion": "Diseñas espacios habitables mediante dibujo, herramientas digitales y criterios técnicos y ambientales.",
+      "opciones": [
+        {
+          "name": "UNI · Lima",
+          "program": "Arquitectura",
+          "url": "https://admision.uni.edu.pe/",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C26",
@@ -388,7 +631,16 @@
       "cursos": "Arte y Cultura; Comunicación",
       "requisitos": "Secundaria completa; algunas instituciones piden prueba de aptitud",
       "salario": 3252,
-      "afin": false
+      "afin": false,
+      "descripcion": "Comunicas ideas visualmente con imágenes, tipografía, identidad de marca y diseño de interfaces.",
+      "opciones": [
+        {
+          "name": "UPC · Lima",
+          "program": "Diseño Profesional Gráfico",
+          "url": "https://upc.edu.pe/transparencia-upc/mallas-curriculares/",
+          "kind": "Programa afín"
+        }
+      ]
     },
     {
       "id": "C27",
@@ -403,7 +655,16 @@
       "cursos": "Matemática; Inglés",
       "requisitos": "Secundaria completa; evaluación de ingreso",
       "salario": 2999,
-      "afin": true
+      "afin": true,
+      "descripcion": "Construyes y pruebas aplicaciones web, móviles o empresariales mediante programación práctica.",
+      "opciones": [
+        {
+          "name": "Tecsup",
+          "program": "Diseño y Desarrollo de Software",
+          "url": "https://www1.tecsup.edu.pe/beca-hijos-de-docentes-0",
+          "kind": "Programa afín"
+        }
+      ]
     },
     {
       "id": "C28",
@@ -418,7 +679,16 @@
       "cursos": "Matemática; Inglés",
       "requisitos": "Secundaria completa; evaluación de ingreso",
       "salario": 2620,
-      "afin": true
+      "afin": true,
+      "descripcion": "Configuras redes, servidores y servicios cloud; diagnosticas fallas y administras conectividad e infraestructura.",
+      "opciones": [
+        {
+          "name": "Tecsup",
+          "program": "Administración de Redes y Comunicaciones",
+          "url": "https://www1.tecsup.edu.pe/beca-hijos-de-docentes-0",
+          "kind": "Programa afín"
+        }
+      ]
     },
     {
       "id": "C29",
@@ -433,7 +703,16 @@
       "cursos": "Matemática; Educación para el Trabajo",
       "requisitos": "Secundaria completa",
       "salario": 2999,
-      "afin": true
+      "afin": true,
+      "descripcion": "Instalas y mantienes equipos informáticos, atiendes incidencias y documentas soluciones de hardware y software.",
+      "opciones": [
+        {
+          "name": "Idat",
+          "program": "Desarrollo de Sistemas de Información",
+          "url": "https://www.idat.edu.pe/carreras-profesionales-tecnicas/computacion-e-informatica",
+          "kind": "Alternativa relacionada, no mismo título"
+        }
+      ]
     },
     {
       "id": "C30",
@@ -448,7 +727,16 @@
       "cursos": "Arte y Cultura; Inglés",
       "requisitos": "Secundaria completa",
       "salario": 2999,
-      "afin": true
+      "afin": true,
+      "descripcion": "Diseñas sitios web e interfaces accesibles y adaptables combinando diseño visual y programación.",
+      "opciones": [
+        {
+          "name": "Idat",
+          "program": "Diseño y Desarrollo Web",
+          "url": "https://www.idat.edu.pe/",
+          "kind": "Consultar modalidad y título"
+        }
+      ]
     },
     {
       "id": "C31",
@@ -463,7 +751,16 @@
       "cursos": "Matemática; Ciencia y Tecnología",
       "requisitos": "Secundaria completa; evaluación de ingreso",
       "salario": 2893,
-      "afin": true
+      "afin": true,
+      "descripcion": "Configuras sensores, controladores y sistemas electrónicos para automatizar procesos industriales.",
+      "opciones": [
+        {
+          "name": "Tecsup",
+          "program": "Electrónica y Automatización Industrial",
+          "url": "https://www1.tecsup.edu.pe/beca-hijos-de-docentes-0",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C32",
@@ -478,7 +775,16 @@
       "cursos": "Ciencia y Tecnología; Educación para el Trabajo",
       "requisitos": "Secundaria completa; evaluación de ingreso",
       "salario": 2701,
-      "afin": true
+      "afin": true,
+      "descripcion": "Diagnosticas y mantienes sistemas mecánicos, eléctricos y electrónicos de vehículos.",
+      "opciones": [
+        {
+          "name": "SENATI",
+          "program": "Mecatrónica Automotriz",
+          "url": "https://www.senati.edu.pe/",
+          "kind": "Consultar sede y convocatoria"
+        }
+      ]
     },
     {
       "id": "C33",
@@ -493,7 +799,16 @@
       "cursos": "Matemática; Ciencia y Tecnología",
       "requisitos": "Secundaria completa",
       "salario": 3672,
-      "afin": false
+      "afin": false,
+      "descripcion": "Instalas y mantienes equipos eléctricos industriales interpretando planos y aplicando medidas de seguridad.",
+      "opciones": [
+        {
+          "name": "Tecsup",
+          "program": "Electricidad Industrial",
+          "url": "https://www1.tecsup.edu.pe/beca-hijos-de-docentes-0",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C34",
@@ -508,7 +823,16 @@
       "cursos": "Ciencia y Tecnología",
       "requisitos": "Secundaria completa; examen médico para prácticas",
       "salario": 2063,
-      "afin": false
+      "afin": false,
+      "descripcion": "Apoyas cuidados básicos de pacientes bajo supervisión del personal sanitario responsable.",
+      "opciones": [
+        {
+          "name": "Idat",
+          "program": "Enfermería técnica",
+          "url": "https://www.idat.edu.pe/",
+          "kind": "Consultar oferta y sede"
+        }
+      ]
     },
     {
       "id": "C35",
@@ -523,7 +847,16 @@
       "cursos": "Educación para el Trabajo; Arte y Cultura",
       "requisitos": "Secundaria completa; costo de insumos y uniforme",
       "salario": 2151,
-      "afin": false
+      "afin": false,
+      "descripcion": "Aprendes técnicas de cocina, manejo seguro de alimentos y organización de servicios gastronómicos.",
+      "opciones": [
+        {
+          "name": "CENFOTUR",
+          "program": "Gastronomía Peruana e Internacional",
+          "url": "https://aprendeturismo.cenfotur.edu.pe/programa/gastronomia-peruana-internacional",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C36",
@@ -538,7 +871,16 @@
       "cursos": "Matemática; Comunicación",
       "requisitos": "Secundaria completa",
       "salario": 2314,
-      "afin": false
+      "afin": false,
+      "descripcion": "Organizas compras, ventas, tareas y recursos de empresas con habilidades prácticas de gestión.",
+      "opciones": [
+        {
+          "name": "Idat",
+          "program": "Administración de Empresas",
+          "url": "https://www.idat.edu.pe/carreras-profesionales-tecnicas/administracion-de-empresas",
+          "kind": "Oferta publicada"
+        }
+      ]
     },
     {
       "id": "C37",
@@ -553,7 +895,16 @@
       "cursos": "Matemática",
       "requisitos": "Secundaria completa",
       "salario": 2193,
-      "afin": false
+      "afin": false,
+      "descripcion": "Registras operaciones y apoyas la preparación de documentos contables y tributarios.",
+      "opciones": [
+        {
+          "name": "CERTUS",
+          "program": "Contabilidad y Tributación",
+          "url": "https://www.certus.edu.pe/carreras/",
+          "kind": "Programa afín"
+        }
+      ]
     },
     {
       "id": "C38",
@@ -568,7 +919,16 @@
       "cursos": "Matemática; Educación para el Trabajo",
       "requisitos": "Secundaria completa",
       "salario": 2314,
-      "afin": true
+      "afin": true,
+      "descripcion": "Coordinas inventarios, almacenes, pedidos, compras y transporte de productos.",
+      "opciones": [
+        {
+          "name": "Idat",
+          "program": "Gestión Logística",
+          "url": "https://www.idat.edu.pe/",
+          "kind": "Programa afín"
+        }
+      ]
     },
     {
       "id": "C39",
@@ -583,7 +943,16 @@
       "cursos": "Comunicación; Arte y Cultura",
       "requisitos": "Secundaria completa",
       "salario": 2499,
-      "afin": false
+      "afin": false,
+      "descripcion": "Creas campañas digitales, contenido y anuncios; analizas resultados mediante métricas.",
+      "opciones": [
+        {
+          "name": "CERTUS",
+          "program": "Dirección de Marketing y Gestión Comercial",
+          "url": "https://www.certus.edu.pe/carreras/",
+          "kind": "Alternativa relacionada: comprobar nivel y título"
+        }
+      ]
     },
     {
       "id": "C40",
@@ -598,7 +967,16 @@
       "cursos": "Inglés; Ciencias Sociales",
       "requisitos": "Secundaria completa",
       "salario": 2151,
-      "afin": false
+      "afin": false,
+      "descripcion": "Organizas servicios para viajeros y huéspedes, atención al cliente y operaciones turísticas y hoteleras.",
+      "opciones": [
+        {
+          "name": "CENFOTUR",
+          "program": "Administración Hotelera / Administración Turística",
+          "url": "https://aprendeturismo.cenfotur.edu.pe/landing/logra-tus-metas-profesionales",
+          "kind": "Programa afín"
+        }
+      ]
     }
   ],
   "profiles": [
@@ -620,7 +998,8 @@
       },
       "presupuesto": 800,
       "preferencia": "carrera corta para trabajar pronto",
-      "preocupacion": "que la universidad sea muy cara"
+      "preocupacion": "que la universidad sea muy cara",
+      "nombre": "Matías"
     },
     {
       "id": "P02",
@@ -640,7 +1019,8 @@
       },
       "presupuesto": 1500,
       "preferencia": "universidad",
-      "preocupacion": "no saber si aguantará una carrera larga"
+      "preocupacion": "no saber si aguantará una carrera larga",
+      "nombre": "Valeria"
     },
     {
       "id": "P03",
@@ -660,7 +1040,8 @@
       },
       "presupuesto": 600,
       "preferencia": "algo creativo con salida laboral",
-      "preocupacion": "que en casa piensen que el arte no da trabajo"
+      "preocupacion": "que en casa piensen que el arte no da trabajo",
+      "nombre": "Camila"
     },
     {
       "id": "P04",
@@ -680,7 +1061,8 @@
       },
       "presupuesto": 500,
       "preferencia": "estudiar cerca de casa",
-      "preocupacion": "el costo de mudarse"
+      "preocupacion": "el costo de mudarse",
+      "nombre": "Diego"
     },
     {
       "id": "P05",
@@ -700,7 +1082,8 @@
       },
       "presupuesto": 1200,
       "preferencia": "trabajar y estudiar a la vez",
-      "preocupacion": "elegir mal y perder dinero"
+      "preocupacion": "elegir mal y perder dinero",
+      "nombre": "Lucía"
     },
     {
       "id": "P06",
@@ -720,7 +1103,8 @@
       },
       "presupuesto": 400,
       "preferencia": "programa técnico",
-      "preocupacion": "que su rendimiento en letras no alcance"
+      "preocupacion": "que su rendimiento en letras no alcance",
+      "nombre": "Adrián"
     },
     {
       "id": "P07",
@@ -740,7 +1124,8 @@
       },
       "presupuesto": 900,
       "preferencia": "universidad pública",
-      "preocupacion": "que no haya la carrera en su ciudad"
+      "preocupacion": "que no haya la carrera en su ciudad",
+      "nombre": "Sofía"
     },
     {
       "id": "P08",
@@ -760,7 +1145,8 @@
       },
       "presupuesto": 1800,
       "preferencia": "universidad",
-      "preocupacion": "la presión familiar por estudiar medicina"
+      "preocupacion": "la presión familiar por estudiar medicina",
+      "nombre": "Gabriel"
     },
     {
       "id": "P09",
@@ -780,7 +1166,8 @@
       },
       "presupuesto": 300,
       "preferencia": "opción pública o con beca",
-      "preocupacion": "no poder pagar pensión"
+      "preocupacion": "no poder pagar pensión",
+      "nombre": "Andrea"
     },
     {
       "id": "P10",
@@ -800,7 +1187,8 @@
       },
       "presupuesto": 1000,
       "preferencia": "todavía no sabe",
-      "preocupacion": "sentir que todos ya decidieron menos él o ella"
+      "preocupacion": "sentir que todos ya decidieron menos él o ella",
+      "nombre": "Nicolás"
     }
   ],
   "fuentes": {
@@ -814,7 +1202,9 @@
     "empleos": "https://www.gob.pe/23475-buscar-trabajo-en-el-portal-empleos-peru",
     "uni": "https://dirce.uni.edu.pe/especialidades-uni",
     "tecsup": "https://www.tecsup.edu.pe/",
-    "unsa": "https://admision.unsa.edu.pe/escuela/ciencias-de-la-nutricion/"
+    "unsa": "https://admision.unsa.edu.pe/escuela/ciencias-de-la-nutricion/",
+    "becaLista": "https://www.pronabec.gob.pe/Beca-18/",
+    "ciscoVlan": "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html"
   },
   "becas": [
     {
@@ -851,5 +1241,6 @@
       ],
       "fuente": "unsa"
     }
-  ]
+  ],
+  "educacionNota": "Ejemplos de oferta educativa consultados el 30/11/2026; algunas denominaciones son afines. Verifica sede, modalidad, duración real, pensión vigente y convocatoria en cada institución. No se confirma elegibilidad Beca 18 por carrera o institución sin la lista de la convocatoria."
 }
