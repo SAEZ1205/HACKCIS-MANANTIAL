@@ -64,7 +64,7 @@ const offered=(Array.isArray(b.offered)?b.offered:[]).filter(x=>typeof x==='stri
 const asksGame=/\b(juego|jugar|simulador|simulacion|mision|experiencia|probar)\b/.test(norm(msg));
 const explicitGame=asksGame&&!/beca|financi|admisi|pension/.test(norm(msg));
 const upchRelevant=/cayetano|bachillerato|cepu/.test(norm(msg))||(/como asi|ciclo cero|ciclo 0|esa modalidad|examen|ingreso/.test(norm(msg))&&priorUser.slice(-3).some(m=>/cayetano|bachillerato|cepu/.test(norm(m.text))));
-const asksMemory=/que (?:juego|juegos|actividades)|que recuerdas|recuerdas.*(?:juego|jug)|he jugado|he probado|entre al|acabo de jugar|termine.*(?:juego|mision)/.test(norm(msg));
+const asksMemory=/que (?:juegos?|actividades) (?:he|hice|jugue|probe|realice|abri)|que recuerdas|recuerdas.*(?:juego|jug)|he jugado|he probado|entre al|acabo de jugar|termine.*(?:juego|mision)/.test(norm(msg));
 const payload={fuente_admision_verificada:upchRelevant?UPCH:undefined,memoria_juegos:gameMemory,orientacion_del_turno:turnGuide,carrera_de_interes:focus?.nombre,tarjetas_ya_mostradas:offered,recursos:resources.map(({id,nombre,detalle})=>({id,nombre,detalle})),perfil:{...profileContext,presupuesto_educativo_soles_mes:presupuesto},historial:history,exploracion:recent,carreras:careerContext,catalogo:data.careers.map(c=>c.id+': '+c.nombre).join('; '),becas:data.becas,notaSalarios:data.salarioNota,mensaje:msg};
 // Only use configured providers; no paid Claude fallback unless explicitly enabled.
 const deadline=Date.now()+24000;
