@@ -32,12 +32,12 @@ El prototipo implementa estos componentes en código; las pruebas reales de prov
 ## Demo rápida
 1. Abre [Futura](https://hackcis-manantial.vercel.app/orientador/).
 2. Selecciona P01 (Matías) o P02 (Sara).
-3. Activa IA con el código de acceso proporcionado por el equipo **en privado**.
+3. La IA se activa automáticamente en la demo pública. Si el equipo configura un código opcional, actívala con ese código privado.
 4. Conversa sobre intereses, presupuesto y dudas. Solicita tres alternativas con requisitos, duración y salidas laborales.
 5. Prueba un simulador, vuelve al chat y solicita orientación a partir de la experiencia.
 6. Consulta fuentes de becas e instituciones.
 
-El modo local, los juegos y el catálogo pueden explorarse sin activar IA. Las demás experiencias que aparecen como futuras no son juegos disponibles.
+El modo local, los juegos y el catálogo pueden explorarse sin activar IA. La demo pública aplica límites temporales por instancia del servidor, no una cuota global persistente; las cuotas de los proveedores siguen vigentes. Las demás experiencias que aparecen como futuras no son juegos disponibles.
 
 ## Arquitectura
 ```mermaid
