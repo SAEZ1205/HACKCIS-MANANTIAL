@@ -71,13 +71,14 @@ const financeQuestion=/beca|financi|pronabec|pension|costo|cuanto cuesta|dinero|
 const opportunity=!shortSocial&&!financeQuestion&&!requestRoutes?relevantExperience:null;
 // Retrieve only information relevant to the current question, rather than
 // inserting the whole career catalog, budgets and scholarships into small talk.
-const institutionQuestion=/universid|institut|tecsup|cayetano|san marcos|unmsm|\buni\b|idat|donde estudiar|donde puedo estudiar|centro de estudios|admisi|ingresar|postular/.test(t);
+const institutionQuestion=/univers|institut|tecsup|cayetano|san marcos|unmsm|\buni\b|idat|donde estudiar|donde puedo estudiar|centro de estudios|admisi|ingresar|postular/.test(t);
 const salaryQuestion=/salario|sueldo|cuanto gan|remuner/.test(t);
 const costQuestion=/presupuesto|pension|precio|cuesta|costo|costos|car[oa]s?\b|dinero|econom|pag[oa]|beca|financi/.test(t);
 const scholarshipQuestion=/beca|financi|pronabec/.test(t);
 const careerQuestion=requestRoutes||/carrera|profesion|diferencia|que hace|en que consiste|que estud|que recomend|que me recomend|opcion|alternativa|campo laboral|trabajo/.test(t);
-const needsFacts=!shortSocial&&(careerQuestion||institutionQuestion||salaryQuestion||costQuestion);
-const wantsGlobal=requestRoutes||(!shortSocial&&!recentRoutes&&careerQuestion&&priorUser.length>=3&&/recomend|opciones|alternativas/.test(t));
+const earlyDiscovery=priorUser.length===0&&!requestRoutes&&!institutionQuestion&&!salaryQuestion&&!costQuestion&&/no\s*(?:se|sé)|nose|indecis|dudas/.test(t)&&!namedNow.length;
+const needsFacts=!shortSocial&&!earlyDiscovery&&(careerQuestion||institutionQuestion||salaryQuestion||costQuestion);
+const wantsGlobal=requestRoutes||(!shortSocial&&!earlyDiscovery&&!recentRoutes&&careerQuestion&&priorUser.length>=3&&/recomend|opciones|alternativas/.test(t));
 const activeCareers=ranked.slice(0,wantsGlobal?5:3);
 const selectedFacts=needsFacts?activeCareers.map(c=>{
  const item={id:c.id,nombre:c.nombre,descripcion:c.descripcion,area:c.area,tipo:c.tipo,intereses:c.intereses};
@@ -91,14 +92,14 @@ const institutionalFacts=[];
 if(institutionQuestion&&(/tecsup|redes|comput|tecnolog|sistemas|software/.test(t+' '+norm(focus?.nombre||'')+' '+norm(profile.intereses)))){
  institutionalFacts.push({institucion:'Tecsup',tipo:'Instituto privado sin fines de lucro',programa:'Administración de Redes y Comunicaciones, afín al programa técnico del reto',pension:'No verificada; no usar el rango del CSV como tarifa',fuente:'https://www.tecsup.edu.pe/carrera/administracion-de-redes-y-comunicaciones/',tarjeta:'tecsupRedes'},{institucion:'UNI',tipo:'Universidad pública',programa:'Ingeniería de Sistemas',admision:'Consultar modalidades oficiales; no se ha verificado una modalidad de ciclo corto con pensión reducida',fuente:'https://admision.uni.edu.pe/modalidades/',tarjeta:'uniAdmision'});
 }
-if(upchRelevant&&institutionQuestion)institutionalFacts.push(UPCH);
+if(upchRelevant&&(institutionQuestion||/bachillerato|cepu|ciclo cero|ciclo 0/.test(t)))institutionalFacts.push(UPCH);
 const currentResources=resources.filter(r=>!offered.includes('RESOURCE:'+r.id)||wantsRepeat).filter(r=>
  (scholarshipQuestion&&['beca18','becaPeru','cayetanoBecas'].includes(r.id))||
  (institutionQuestion&&['sunedu','minedu','uniAdmision','tecsupRedes','cayetanoAdmision'].includes(r.id))||
  (salaryQuestion&&r.id==='miCarrera')
 ).filter(r=>!r.id.startsWith('cayetano')||upchRelevant).filter(r=>!['uniAdmision','tecsupRedes'].includes(r.id)||institutionalFacts.some(i=>i.tarjeta===r.id));
 const allowedResourceIds=new Set(currentResources.map(r=>r.id));
-const turnHint=shortSocial?'Solo responde al mensaje social; no hay motivo para mostrar tarjetas.':requestRoutes?'Pidió orientación global: compara tres caminos con razones y fichas.':opportunity?'Una experiencia podría encajar: '+gameNames[opportunity]+'. Puedes recomendarla si aporta, o continuar escuchando.':recentRoutes?'Ya comparaste carreras recientemente; profundiza sin repetirlas.':'Responde al tema concreto de este turno.';
+const turnHint=shortSocial?'Solo responde al mensaje social; no hay motivo para mostrar tarjetas.':earlyDiscovery?'Está iniciando su exploración: descubre qué disfruta antes de presentar opciones.':requestRoutes?'Pidió orientación global: compara tres caminos con razones y fichas.':opportunity?'Una experiencia podría encajar: '+gameNames[opportunity]+'. Puedes recomendarla si aporta, o continuar escuchando.':recentRoutes?'Ya comparaste carreras recientemente; profundiza sin repetirlas.':'Responde al tema concreto de este turno.';
 const payload={
  perfil:{nombre:profile.nombre,edad:profile.edad,ciudad:institutionQuestion?profile.ciudad:undefined,intereses:profile.intereses,fortalezas:profile.fortalezas,preferencia:needsFacts?profile.preferencia:undefined,preocupacion:costQuestion?profile.preocupacion:undefined,presupuesto_educativo_soles_mes:costQuestion||wantsGlobal?presupuesto:undefined},
  carrera_mencionada:focus?.nombre,
