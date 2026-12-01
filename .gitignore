@@ -1,0 +1,13 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vercel/
+node_modules/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+*.log
