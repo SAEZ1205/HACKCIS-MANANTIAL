@@ -49,7 +49,8 @@ const ranked=data.careers.map(c=>({c,score:words.reduce((sum,w)=>sum+(norm(c.nom
 const history=(Array.isArray(b.history)?b.history:[]).slice(-6).filter(m=>m&&['me','bot'].includes(m.role)).map(m=>({role:m.role, text:clean(m.text,550)}));
 const {presupuesto,...profileContext}=profile;
 const careerContext=ranked.map(({min,max,...c})=>({...c,costos_educativos:{unidad:'soles por mes',oferta_publica_sin_pension:min===0,rango_referencial_todas_las_ofertas:{min,max},nota:'Rango conjunto de oferta pública y privada. El máximo NO es una pensión pública ni tarifa de institución específica. No incluye gastos adicionales.'}}));
-const institutional=/beca|financi|admisi|universidad|cayetano|san marcos|unmsm|ingresar|preparar|pension/.test(norm(msg));
+const institutionalTerms=/beca|financi|admisi|universidad|cayetano|san marcos|unmsm|ingresar|preparar|pension/;
+const institutional=institutionalTerms.test(norm(msg))||(/otra.*opcion|manteniendo|mis requisitos/.test(norm(msg))&&priorUser.slice(-2).some(m=>institutionalTerms.test(norm(m.text))));
 const explicitOptions=/\b(tres|3)\b.*\b(carreras|opciones|alternativas|caminos|rutas)\b|\b(que carreras|mis opciones|recomiendame|recomiendas|compara|alternativas)\b/.test(norm(msg));
 const previousUserTurns=history.filter(m=>m.role==='me').length;
 const turnGuide=institutional&&focus&&!/\b(tres|3)\b.*\bcarreras\b|otra carrera|cambiar de carrera/.test(norm(msg))?'Busca vías para mantener la carrera de interés ('+focus.nombre+'); no cambies de profesión por defecto.':explicitOptions?'El estudiante pide opciones: responde ahora; tres caminos si pide recomendación general.':previousUserTurns===0?'Primera consulta: responde a su duda concreta, sin listas de alternativas a menos que las solicite.': 'Continúa naturalmente: si hay suficiente contexto, ofrece opciones pertinentes; si todavía está explorando, profundiza solo lo necesario.';
@@ -95,6 +96,7 @@ for(let p of providers){
  resourceTags=[...new Set(resourceTags)].filter(id=>asksFinance||asksAdmission||!offered.includes('RESOURCE:'+id)).slice(0,2);
  let gameIds=tags.filter(t=>t==='GAME:med'||t==='GAME:datacenter').map(t=>t.slice(5)).filter(id=>explicitGame||(!offered.includes('GAME:'+id)&&!recent.some(e=>e.id===id&&['game_start','game_complete'].includes(e.type)))).slice(0,1);
  if(asksFinance||asksAdmission||resourceTags.length)gameIds=[];
+ if((asksFinance||asksAdmission)&&! /\b(tres|3)\b.*\bcarreras\b/.test(norm(msg)))careerIds=[];
  if(careerIds.length){resourceTags=[];gameIds=[]}
  const visible=answer.replace(/\[\[(?:GAME|RESOURCE|CAREER):[^\]]*\]\]/g,'').trim();
  if(!visible)continue;return res.status(200).json({text:visible,games:gameIds,resources:resourceTags,careers:careerIds,focusCareer:focus?.id,provider:p.id,label:p.label,model:p.model,usage:result.usage||result.usageMetadata});
