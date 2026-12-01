@@ -5,7 +5,7 @@ Cierre: 2 de diciembre de 2026, 16:00 (Lima). Entrega por https://hackcis.lat/eq
 - Repositorio con código funcional, commits en plazo, licencia MIT del equipo y avisos de terceros.
 - Video demo de hasta 60 segundos, con capturas reales del producto.
 - PDF de hasta 7 láminas.
-- Enlace desplegado opcional; si se entrega, facilitar acceso al jurado por canal privado.
+- Enlace desplegado opcional; si se entrega, comprobar acceso directo del jurado; si se activa el código opcional, facilitarlo por canal privado.
 
 ## Rúbrica
 Problema 20; prototipo 25; agentes IA 20; viabilidad 20; presentación 15.
