@@ -10,12 +10,12 @@ Importar el repositorio, rama main, Framework Other, raíz del repositorio. La f
 Variables de entorno (Settings > Environment Variables):
 - GROQ_API_KEY: clave privada de Groq.
 - GEMINI_API_KEY: clave privada de Google AI Studio.
-- FUTURA_DEMO_CODE: contraseña privada distinta de las claves API.
+- FUTURA_DEMO_CODE: opcional; dejar sin configurar para acceso público automático. Si se define, usar una contraseña privada distinta de las claves API.
 - AI_PROVIDER: groq (predeterminado) o gemini.
 - GROQ_MODEL: openai/gpt-oss-120b (predeterminado).
 - GEMINI_MODEL: gemini-3.8-flash (predeterminado).
 - Claude opcional: ANTHROPIC_API_KEY, CLAUDE_MODEL y ENABLE_CLAUDE=true únicamente con crédito autorizado.
-Redeploy. /api/chat mediante GET indica proveedores configurados, no saldo ni validez de claves. En el chat pulsar Activar IA, introducir el código de demo y elegir proveedor. Si falla, intenta el siguiente configurado; si todos fallan, motor local. La interfaz muestra el proveedor que realmente respondió. No enviar claves al navegador.
-Usar exclusivamente cuentas gratuitas o créditos educativos autorizados. No habilitar facturación. El código de demo no es autenticación de producción ni límite global de solicitudes. No introducir datos reales de menores; las conversaciones y eventos recientes se envían al proveedor activo cuando se conversa. Los términos y tratamiento de datos dependen del proveedor.
+Redeploy. /api/chat mediante GET indica proveedores configurados, no saldo ni validez de claves. En la demo pública la IA se activa automáticamente; elegir proveedor si se desea. Solo si se configura el código opcional, pulsar Activar IA e introducirlo. Si falla, intenta el siguiente configurado; si todos fallan, motor local. La interfaz muestra el proveedor que realmente respondió. No enviar claves al navegador.
+Usar exclusivamente cuentas gratuitas o créditos educativos autorizados. No habilitar facturación. El modo público limita a 6 solicitudes por IP/minuto y 18 por instancia/minuto de forma aproximada en memoria; no es protección distribuida ni cuota global garantizada. El código opcional no es autenticación de producción. Claude requiere código y habilitación explícita. No introducir datos reales de menores; las conversaciones y eventos recientes se envían al proveedor activo cuando se conversa. Los términos y tratamiento de datos dependen del proveedor.
 ## Datos y límites
 40 carreras, 10 perfiles ficticios, referencias MTPE históricas y becas; oferta institucional parcial. El motor usa búsqueda estructurada, no vectorial ni datos en vivo. La visita de salud es vocacional, no entrenamiento clínico. Requiere Internet y WebGL. Verificación de sintaxis realizada; pendiente prueba completa del navegador y API real con créditos autorizados.
