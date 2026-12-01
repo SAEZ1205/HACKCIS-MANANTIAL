@@ -61,11 +61,11 @@ const previousUserTurns=priorUser.length;
 const resources=Array.isArray(data.recursosMentor)?data.recursosMentor:[];
 const offered=(Array.isArray(b.offered)?b.offered:[]).filter(x=>typeof x==='string'&&/^(GAME|RESOURCE|CAREER):[A-Za-z0-9]+$/.test(x)).slice(-24);
 const asksGame=/\b(juego|jugar|simulador|simulacion|mision|experiencia|probar)\b/.test(norm(msg));
-const explicitGame=asksGame&&!/beca|financi|admisi|pension/.test(norm(msg));
+const explicitGame=/\b(quiero jugar|quiero probar|puedo jugar|puedo probar|recomiendame un juego|que simulador|que juego me recomiendas|volver a jugar|probar una mision)\b/.test(norm(msg))&&!/beca|financi|admisi|pension/.test(norm(msg));
 const upchRelevant=/cayetano|bachillerato|cepu/.test(norm(msg))||(/como asi|ciclo cero|ciclo 0|esa modalidad|examen|ingreso/.test(norm(msg))&&priorUser.slice(-3).some(m=>/cayetano|bachillerato|cepu/.test(norm(m.text))));
 const asksMemory=/que (?:juegos?|actividades) (?:he|hice|jugue|probe|realice|abri)|que recuerdas|recuerdas.*(?:juego|jug)|he jugado|he probado|entre al|acabo de jugar|termine.*(?:juego|mision)/.test(norm(msg));
 const t=norm(msg);
-const wantsRoutes=/\b(?:tres|3)\s+(?:carreras|opciones|alternativas|caminos|rutas)|\b(?:mis opciones|que carreras me recomend|que carrera me recomend|que me recomendarias estudiar|cuales.*(?:mis mejores opciones|carreras.*encajan)|recomiendame (?:una|tres|3|algunas) carreras|que carreras (?:podria|puedo) estudiar)\b/.test(t)||(/que me recomendarias|que me recomiendas|que me recomendarias hacer/.test(t)&&/todo lo que|con lo que|tomando en cuenta|hemos hablado/.test(t));
+const wantsRoutes=/\b(?:tres|3)\s+(?:carreras|opciones|alternativas|caminos|rutas)|\b(?:mis opciones|que carreras me recomiendas|que carrera me recomiendas|que carreras me recomendarias|que carrera me recomendarias|que me recomendarias estudiar|cuales.*(?:mis mejores opciones|carreras.*encajan)|recomiendame (?:una|tres|3|algunas) carreras|que carreras (?:podria|puedo) estudiar)\b/.test(t)||(/que me recomendarias|que me recomiendas|que me recomendarias hacer/.test(t)&&/todo lo que|con lo que|tomando en cuenta|hemos hablado/.test(t));
 const financeOrAdmission=/beca|financi|pronabec|admisi|ingresar|modalidad|bachillerato|cepu|examen|pension/.test(t);
 const memoryOrReflection=asksMemory||/me gusto|me encanto|no disfrute|no me gusto|estuvo.*(?:interesante|piola)|acabe|complete/.test(t)&&gameMemory.length>0;
 const explicitPlay=/\b(quiero jugar|quiero probar|puedo jugar|puedo probar|recomiendame un juego|que simulador|que juego me recomiendas|probar una mision)\b/.test(t);
@@ -109,7 +109,7 @@ for(let p of providers){
  const tags=[...new Set([...answer.matchAll(/\[\[(GAME|RESOURCE|CAREER):([A-Za-z0-9]+)\]\]/g)].map(m=>m[1]+':'+m[2]))];
  const validCareer=new Set(ranked.map(c=>c.id));
  let careerIds=tags.filter(t=>t.startsWith('CAREER:')&&validCareer.has(t.slice(7))).map(t=>t.slice(7)).slice(0,3);
- if(!allowRoutes||careerIds.length!==3)careerIds=[];if(!wantsRoutes&&careerIds.every(id=>offered.includes('CAREER:'+id)))careerIds=[];
+ if(!allowRoutes||careerIds.length!==3)careerIds=[];if(careerIds.length===3&&careerIds.every(id=>offered.includes('CAREER:'+id))&&!/otra|nueva|repite|compara|ver.*ficha/.test(t))careerIds=[];
  const resourceIds=new Set(resources.map(r=>r.id));
  let resourceTags=tags.filter(t=>t.startsWith('RESOURCE:')&&resourceIds.has(t.slice(9))).map(t=>t.slice(9));
  const asksFinance=/beca|financi|pronabec/.test(norm(msg)), asksCayetano=/cayetano/.test(norm(msg)), asksAdmission=/admisi|ingresar|modalidad|bachillerato|cepu|examen/.test(norm(msg));
@@ -123,6 +123,7 @@ if(suggestedGame&&!asksFinance&&!asksAdmission&&!asksMemory)gameIds=[suggestedGa
  if(!gameIds.length&&directGame&&!asksFinance&&!asksAdmission&&!asksMemory){const health=/medicina|salud|hospital|enfermer/.test(norm(msg+' '+(focus?.nombre||'')+' '+profile.intereses));const tech=/redes|cloud|comput|tecnolog|software/.test(norm(msg+' '+(focus?.nombre||'')+' '+profile.intereses));if(health!==tech)gameIds=[health?'med':'datacenter']}
 if(suggestedGame&&!asksFinance&&!asksAdmission)resourceTags=[];
 if(asksFinance||asksAdmission||resourceTags.length||asksMemory)gameIds=[];
+ if(mode==='charla'&&!suggestedGame&&!explicitGame&&previousUserTurns===0)gameIds=[];
  if((asksFinance||asksAdmission)&&! /\b(tres|3)\b.*\bcarreras\b/.test(norm(msg)))careerIds=[];
  if(careerIds.length){resourceTags=[];gameIds=[]}
  let visible=answer.replace(/\[\[(?:GAME|RESOURCE|CAREER):[^\]]*\]\]/g,'').trim();
