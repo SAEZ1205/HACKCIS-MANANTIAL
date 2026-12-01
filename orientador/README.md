@@ -1,14 +1,18 @@
 # Futura — ABCDream / HACK[CIS] UNI 2026
-Prototipo académico no oficial, separado de la maqueta corporativa. Abrir orientador/index.html mediante un servidor HTTP.
+Prototipo académico no oficial. En la raíz, el botón Futura abre /orientador/.
 ## Probar
-- En la raíz, el botón Futura abre /orientador/.
-- Seleccionar P01–P10 o invitado. La sesión guarda historial y progreso por perfil en localStorage del navegador; no es autenticación real.
-- Explorar el catálogo y enviar mensajes al mentor local; las respuestas no se generan con Claude.
-- Abrir Redes y Cloud, iniciar la misión y usar WASD, ratón, E, ESC. Seguir el marcador azul hasta completar las cuatro tareas.
-- Otras experiencias solo permiten consultar fichas; no son juegos disponibles.
-## Vercel
-Importar SAEZ1205/HACKCIS-MANANTIAL desde GitHub, rama main, Framework Preset Other, raíz del repositorio, sin comandos de build/install y sin directorio de salida personalizado. No requiere variables de entorno. Three.js 0.170.0 se carga desde jsDelivr, y las fuentes desde Google Fonts. Hace falta internet, navegador con WebGL y teclado/ratón.
-## Datos
-data.json contiene el catálogo de 40 carreras, 10 perfiles ficticios y una síntesis de referencias salariales históricas MTPE y fuentes de becas. La oferta institucional incluida es parcial, no un censo de universidades ni salarios vigentes. No se hacen búsquedas vectoriales ni en vivo; el motor busca coincidencias de palabras y áreas.
-## Pendiente
-Validación en navegador y GPU real; Claude API, autenticación segura y persistencia SQL compartida, enriquecimiento verificable, accesibilidad/táctil para el juego y más simuladores. No introducir datos reales ni secretos en esta versión pública.
+- Seleccionar P01 (Matías) o P02 (Sara), otro perfil ficticio o invitado.
+- El historial y progreso se guardan por perfil en localStorage. No hay autenticación real ni SQL.
+- La memoria de exploración registra apertura de fichas, clics en fuentes, inicio y finalización de juegos y reflexión. Se puede desactivar y borrar mediante el control del chat.
+- Redes y Cloud: diagnóstico, cableado, VLAN y verificación. Medicina y salud: escucha, observación, registro y colaboración. Ambos usan WASD, ratón, E y ESC. Los demás juegos son conceptos.
+## Claude en Vercel
+Importar SAEZ1205/HACKCIS-MANANTIAL, rama main, Framework Other, raíz del repositorio, sin build personalizado. La función Node.js /api/chat se ejecuta en Vercel, no en GitHub Pages.
+En Settings > Environment Variables, agregar:
+- ANTHROPIC_API_KEY: clave privada obtenida de Claude Console.
+- FUTURA_DEMO_CODE: código privado de acceso a la demo, distinto de la clave API.
+- CLAUDE_MODEL: claude-haiku-5-5 (predeterminado) o claude-sonnet-5-5.
+Redeploy. En el chat, pulsar Activar Claude e introducir únicamente el código de demo. Nunca compartir la API key con el navegador.
+Configurar el límite de gasto en el workspace de Anthropic y reservar saldo para la final. El código de demo restringe el acceso, pero no es un límite global de solicitudes ni autenticación de producción. Una llamada por mensaje, máximo 650 tokens de salida, historial y eventos acotados y recuperación local de carreras. Si Claude falla, el motor local sigue funcionando, con el estado explícito.
+No introducir datos reales de menores. Si la memoria está activa, los eventos recientes se comparten al enviar mensajes a Claude. Solo los datos ficticios del catálogo y el contexto de la conversación se usan para responder.
+## Datos y límites
+40 carreras, 10 perfiles ficticios, referencias MTPE históricas y becas; oferta institucional parcial. El motor usa búsqueda estructurada, no vectorial ni datos en vivo. La visita de salud es vocacional, no entrenamiento clínico. Requiere Internet y WebGL. Verificación de sintaxis realizada; pendiente prueba completa del navegador y API real con créditos autorizados.
