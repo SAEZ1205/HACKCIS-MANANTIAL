@@ -267,6 +267,12 @@
           "program": "Medicina Humana",
           "url": "https://admision.unmsm.edu.pe/Website20262/E/E.html",
           "kind": "Oferta publicada"
+        },
+        {
+          "name": "Universidad Peruana Cayetano Heredia · Lima",
+          "program": "Medicina",
+          "url": "https://cayetano.edu.pe/pregrado/carreras/medicina/",
+          "kind": "Oferta publicada; verificar admisión y pensión"
         }
       ]
     },
@@ -1204,12 +1210,14 @@
     "tecsup": "https://www.tecsup.edu.pe/",
     "unsa": "https://admision.unsa.edu.pe/escuela/ciencias-de-la-nutricion/",
     "becaLista": "https://www.pronabec.gob.pe/Beca-18/",
-    "ciscoVlan": "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html"
+    "ciscoVlan": "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html",
+    "cayetanoBecas": "https://becas.cayetano.edu.pe/",
+    "cayetanoAdmision": "https://cayetano.edu.pe/admision/"
   },
   "becas": [
     {
       "nombre": "Beca 18",
-      "detalle": "Verificar rendimiento, modalidad, vulnerabilidad y programa/sede elegible. Inscripción al examen 2027 cerrada según recopilación del 29/11/2026. Presupuesto no acredita SISFOH."
+      "detalle": "Consultar convocatoria 2027; inscripción al examen cerrada según recopilación del 29/11/2026. Verificar modalidad, mérito, vulnerabilidad y elegibilidad exacta de institución, sede y programa; no confirmar Medicina ni privadas sin listado vigente."
     },
     {
       "nombre": "Beca Perú",
@@ -1242,5 +1250,49 @@
       "fuente": "unsa"
     }
   ],
-  "educacionNota": "Ejemplos de oferta educativa consultados el 30/11/2026; algunas denominaciones son afines. Verifica sede, modalidad, duración real, pensión vigente y convocatoria en cada institución. No se confirma elegibilidad Beca 18 por carrera o institución sin la lista de la convocatoria."
+  "educacionNota": "Ejemplos de oferta educativa consultados el 30/11/2026; algunas denominaciones son afines. Verifica sede, modalidad, duración real, pensión vigente y convocatoria en cada institución. No se confirma elegibilidad Beca 18 por carrera o institución sin la lista de la convocatoria.",
+  "recursosMentor": [
+    {
+      "id": "beca18",
+      "nombre": "Beca 18",
+      "detalle": "Consulta la convocatoria, requisitos y programas elegibles. No garantiza una beca ni una plaza.",
+      "url": "https://www.pronabec.gob.pe/Beca-18/"
+    },
+    {
+      "id": "becaPeru",
+      "nombre": "Beca Perú",
+      "detalle": "Revisa las vacantes, cobertura y condiciones por institución.",
+      "url": "https://www.pronabec.gob.pe/beca-peru/"
+    },
+    {
+      "id": "cayetanoBecas",
+      "nombre": "Becas de Cayetano Heredia",
+      "detalle": "Consulta ayudas institucionales, etapa de estudios y requisitos. No todas cubren Medicina ni están abiertas.",
+      "url": "https://becas.cayetano.edu.pe/"
+    },
+    {
+      "id": "cayetanoAdmision",
+      "nombre": "Admisión a Cayetano Heredia",
+      "detalle": "Revisa modalidades, requisitos y costos oficiales de admisión.",
+      "url": "https://cayetano.edu.pe/admision/"
+    },
+    {
+      "id": "miCarrera",
+      "nombre": "Mi Carrera · MTPE",
+      "detalle": "Explora información de carreras y remuneraciones con su periodo de referencia.",
+      "url": "https://micarrera.trabajo.gob.pe/"
+    },
+    {
+      "id": "sunedu",
+      "nombre": "Programas universitarios · SUNEDU",
+      "detalle": "Consulta oferta universitaria registrada.",
+      "url": "https://www.datosabiertos.gob.pe/dataset/sunedu-programas-acad%C3%A9micos"
+    },
+    {
+      "id": "minedu",
+      "nombre": "Institutos · MINEDU",
+      "detalle": "Consulta información oficial sobre educación técnica.",
+      "url": "https://www.gob.pe/minedu"
+    }
+  ]
 }
