@@ -1046,8 +1046,7 @@
       },
       "presupuesto": 600,
       "preferencia": "algo creativo con salida laboral",
-      "preocupacion": "que en casa piensen que el arte no da trabajo",
-      "nombre": "Camila"
+      "preocupacion": "que en casa piensen que el arte no da trabajo"
     },
     {
       "id": "P04",
@@ -1067,8 +1066,7 @@
       },
       "presupuesto": 500,
       "preferencia": "estudiar cerca de casa",
-      "preocupacion": "el costo de mudarse",
-      "nombre": "Diego"
+      "preocupacion": "el costo de mudarse"
     },
     {
       "id": "P05",
@@ -1088,8 +1086,7 @@
       },
       "presupuesto": 1200,
       "preferencia": "trabajar y estudiar a la vez",
-      "preocupacion": "elegir mal y perder dinero",
-      "nombre": "Lucía"
+      "preocupacion": "elegir mal y perder dinero"
     },
     {
       "id": "P06",
@@ -1109,8 +1106,7 @@
       },
       "presupuesto": 400,
       "preferencia": "programa técnico",
-      "preocupacion": "que su rendimiento en letras no alcance",
-      "nombre": "Adrián"
+      "preocupacion": "que su rendimiento en letras no alcance"
     },
     {
       "id": "P07",
@@ -1130,8 +1126,7 @@
       },
       "presupuesto": 900,
       "preferencia": "universidad pública",
-      "preocupacion": "que no haya la carrera en su ciudad",
-      "nombre": "Sofía"
+      "preocupacion": "que no haya la carrera en su ciudad"
     },
     {
       "id": "P08",
@@ -1151,8 +1146,7 @@
       },
       "presupuesto": 1800,
       "preferencia": "universidad",
-      "preocupacion": "la presión familiar por estudiar medicina",
-      "nombre": "Gabriel"
+      "preocupacion": "la presión familiar por estudiar medicina"
     },
     {
       "id": "P09",
@@ -1172,8 +1166,7 @@
       },
       "presupuesto": 300,
       "preferencia": "opción pública o con beca",
-      "preocupacion": "no poder pagar pensión",
-      "nombre": "Andrea"
+      "preocupacion": "no poder pagar pensión"
     },
     {
       "id": "P10",
@@ -1193,8 +1186,7 @@
       },
       "presupuesto": 1000,
       "preferencia": "todavía no sabe",
-      "preocupacion": "sentir que todos ya decidieron menos él o ella",
-      "nombre": "Nicolás"
+      "preocupacion": "sentir que todos ya decidieron menos él o ella"
     }
   ],
   "fuentes": {
