@@ -4,7 +4,7 @@ Prototipo académico no oficial. En la raíz, el botón Futura abre /orientador/
 - Seleccionar P01 (Matías) o P02 (Sara), otro perfil ficticio o invitado.
 - El historial y progreso se guardan por perfil en localStorage. No hay autenticación real ni SQL.
 - La memoria de exploración registra apertura de fichas, clics en fuentes, inicio y finalización de juegos y reflexión. Se puede desactivar y borrar mediante el control del chat.
-- Redes y Cloud: diagnóstico, cableado, estación de trabajo móvil con laptop y cable de consola, show interfaces status, configuración VLAN y verificación. Medicina y salud: escucha, observación, registro, práctica tridimensional de precisión con maniquí en quirófano docente y colaboración. La tarea no reproduce una operación real. Ambos usan WASD, ratón, E y ESC. Los demás juegos son conceptos.
+- Redes y Cloud: diagnóstico, cableado, estación de trabajo móvil con laptop y cable de consola, show interfaces status, configuración VLAN y verificación; consola IOS guiada, modos EXEC/config/config-if, abreviaturas y avance automático. Medicina y salud: imagen ilustrativa, preparación de instrumental, extracción virtual de marcadores en maniquí 3D y comparación final. No reproduce un procedimiento clínico real. Ambos usan WASD, ratón, E y ESC. Los demás juegos son conceptos.
 ## Claude en Vercel
 Importar SAEZ1205/HACKCIS-MANANTIAL, rama main, Framework Other, raíz del repositorio, sin build personalizado. La función Node.js /api/chat se ejecuta en Vercel, no en GitHub Pages.
 En Settings > Environment Variables, agregar:
