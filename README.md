@@ -20,7 +20,7 @@ Elegir qué estudiar implica conocer los intereses, las habilidades, el costo de
 ## El prototipo
 | Componente | Alcance |
 |---|---|
-| Mentor vocacional | GPT-OSS 120B mediante Groq, Gemini como respaldo; motor local de contingencia |
+| Mentor vocacional | Gemini como proveedor principal, GPT-OSS 120B mediante Groq como respaldo; motor local de contingencia |
 | Catálogo | 40 caminos educativos con requisitos, duración, salidas y costos referenciales |
 | Perfiles | 10 estudiantes ficticios del reto |
 | Experiencias 3D | Redes y Cloud; Medicina y salud (maniquí de entrenamiento) |
@@ -48,7 +48,7 @@ flowchart TD
  UI --> C[Catálogo JSON]
  UI --> API[API Node.js en Vercel]
  API --> R[Recuperación estructurada de carreras y contexto]
- R --> L[Groq / Gemini]
+ R --> L[Gemini / Groq]
  L --> API
  API --> UI
 ```
