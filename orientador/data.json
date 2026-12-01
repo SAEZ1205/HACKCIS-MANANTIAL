@@ -19,8 +19,8 @@
         {
           "name": "UNI · Lima",
           "program": "Ingeniería de Sistemas",
-          "url": "https://admision.uni.edu.pe/",
-          "kind": "Oferta publicada"
+          "url": "https://admision.uni.edu.pe/modalidades/",
+          "kind": "Universidad pública · consultar modalidades de admisión oficiales"
         },
         {
           "name": "UNMSM · Lima",
@@ -691,8 +691,8 @@
         {
           "name": "Tecsup",
           "program": "Administración de Redes y Comunicaciones",
-          "url": "https://www1.tecsup.edu.pe/beca-hijos-de-docentes-0",
-          "kind": "Programa afín"
+          "url": "https://www.tecsup.edu.pe/carrera/administracion-de-redes-y-comunicaciones/",
+          "kind": "Instituto privado · programa afín · confirmar pensión y sede"
         }
       ]
     },
@@ -1285,6 +1285,18 @@
       "nombre": "Institutos · MINEDU",
       "detalle": "Consulta información oficial sobre educación técnica.",
       "url": "https://www.gob.pe/minedu"
+    },
+    {
+      "id": "tecsupRedes",
+      "nombre": "Redes y Comunicaciones · Tecsup",
+      "detalle": "Instituto privado. Consulta su programa afín, modalidad y pensiones vigentes; el rango del CSV no es su tarifa.",
+      "url": "https://www.tecsup.edu.pe/carrera/administracion-de-redes-y-comunicaciones/"
+    },
+    {
+      "id": "uniAdmision",
+      "nombre": "Modalidades de admisión · UNI",
+      "detalle": "Consulta las modalidades oficiales. No se ha verificado una vía de ciclo corto con pensión reducida.",
+      "url": "https://admision.uni.edu.pe/modalidades/"
     }
   ]
 }
