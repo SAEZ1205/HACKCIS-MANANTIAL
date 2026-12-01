@@ -11,7 +11,7 @@ Variables de entorno (Settings > Environment Variables):
 - GROQ_API_KEY: clave privada de Groq.
 - GEMINI_API_KEY: clave privada de Google AI Studio.
 - FUTURA_DEMO_CODE: opcional; dejar sin configurar para acceso público automático. Si se define, usar una contraseña privada distinta de las claves API.
-- AI_PROVIDER: groq (predeterminado) o gemini.
+- AI_PROVIDER: gemini (predeterminado) o groq.
 - GROQ_MODEL: openai/gpt-oss-120b (predeterminado).
 - GEMINI_MODEL: gemini-3.8-flash (predeterminado).
 - Claude opcional: ANTHROPIC_API_KEY, CLAUDE_MODEL y ENABLE_CLAUDE=true únicamente con crédito autorizado.
