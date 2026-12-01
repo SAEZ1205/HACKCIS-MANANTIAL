@@ -8,10 +8,13 @@ const norm=s=>clean(s,1500).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 const secure=(a,b)=>{const x=Buffer.from(String(a||'')),y=Buffer.from(String(b||''));return x.length===y.length&&timingSafeEqual(x,y)};
 export default async function handler(req,res){
 res.setHeader('Cache-Control','no-store');
-const key=process.env.ANTHROPIC_API_KEY,code=process.env.FUTURA_DEMO_CODE;
-if(req.method==='GET')return res.status(200).json({configured:!!(key&&code)});
+const code=process.env.FUTURA_DEMO_CODE;
+const providers=[{id:'groq',label:'Groq',key:process.env.GROQ_API_KEY,model:process.env.GROQ_MODEL||'openai/gpt-oss-120b'},{id:'gemini',label:'Gemini',key:process.env.GEMINI_API_KEY,model:process.env.GEMINI_MODEL||'gemini-3.8-flash'},{id:'claude',label:'Claude',key:process.env.ANTHROPIC_API_KEY,model:process.env.CLAUDE_MODEL||'claude-haiku-5-5'}].filter(p=>p.key&&(p.id!=='claude'||process.env.ENABLE_CLAUDE==='true'));
+const preferred=process.env.AI_PROVIDER||'groq';
+providers.sort((a,b)=>Number(b.id===preferred)-Number(a.id===preferred));
+if(req.method==='GET')return res.status(200).json({configured:!!(providers.length&&code),providers:code?providers.map(({id,label,model})=>({id,label,model})):[]});
 if(req.method!=='POST')return res.status(405).json({error:'Método no permitido'});
-if(!key||!code)return res.status(503).json({error:'Claude aún no está configurado'});
+if(!providers.length||!code)return res.status(503).json({error:'IA aún no configurada'});
 if(!secure(req.headers['x-futura-demo'],code))return res.status(401).json({error:'Código de demo requerido'});
 let b=req.body;try{if(typeof b==='string')b=JSON.parse(b)}catch{return res.status(400).json({error:'JSON inválido'})}
 if(!b||JSON.stringify(b).length>22000)return res.status(400).json({error:'Solicitud inválida'});
@@ -26,12 +29,32 @@ for(const c of data.careers)if(norm(msg).includes(norm(c.nombre)))selected.add(c
 const ranked=data.careers.map(c=>({c,score:words.reduce((sum,w)=>sum+(norm(c.nombre+' '+c.intereses+' '+c.area).includes(w)?1:0),0)+(selected.has(c.id)?3:0)})).sort((a,b)=>b.score-a.score).slice(0,7).map(x=>x.c);
 const history=(Array.isArray(b.history)?b.history:[]).slice(-10).filter(m=>m&&['me','bot'].includes(m.role)).map(m=>({role:m.role, text:clean(m.text,700)}));
 const payload={perfil:profile,historial:history,exploracion:recent,carreras:ranked,catalogo:data.careers.map(c=>({id:c.id,nombre:c.nombre,area:c.area})),becas:data.becas,fuentes:data.fuentes,notaSalarios:data.salarioNota,mensaje:msg};
-const model=process.env.CLAUDE_MODEL||'claude-haiku-5-5';
-try{
-const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01'},body:JSON.stringify({model,max_tokens:650,system:SYSTEM,messages:[{role:'user',content:JSON.stringify(payload)}]}),signal:AbortSignal.timeout(23000)});
-if(!r.ok){console.error('Anthropic status',r.status);return res.status(502).json({error:'Claude no disponible',status:r.status})}
-const result=await r.json();const text=(result.content||[]).filter(x=>x.type==='text').map(x=>x.text).join('\n').trim();
-if(!text)return res.status(502).json({error:'Respuesta vacía'});
-return res.status(200).json({text,model,usage:result.usage});
-}catch(e){console.error('Claude request failed',e.name);return res.status(502).json({error:'Claude no disponible'})}
+// Only use configured providers; no paid Claude fallback unless explicitly enabled.
+const deadline=Date.now()+24000;
+const requested=providers.find(p=>p.id===b.provider);
+if(requested)providers.sort((a,b)=>Number(b.id===requested.id)-Number(a.id===requested.id));
+const prompt=JSON.stringify(payload);
+for(let p of providers){
+ const remaining=deadline-Date.now();if(remaining<1500)break;
+ try{
+ let url,headers={'content-type':'application/json'},body;
+ if(p.id==='groq'){
+ url='https://api.groq.com/openai/v1/chat/completions';headers.authorization='Bearer '+p.key;
+ body={model:p.model,messages:[{role:'system',content:SYSTEM},{role:'user',content:prompt}],max_completion_tokens:1400,stream:false};
+ if(p.model.startsWith('openai/gpt-oss-'))Object.assign(body,{reasoning_effort:'low',include_reasoning:false});
+ }else if(p.id==='gemini'){
+ url='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(p.model)+':generateContent';headers['x-goog-api-key']=p.key;
+ body={systemInstruction:{parts:[{text:SYSTEM}]},contents:[{role:'user',parts:[{text:prompt}]}],generationConfig:{maxOutputTokens:1400}};
+ }else{
+ url='https://api.anthropic.com/v1/messages';headers['x-api-key']=p.key;headers['anthropic-version']='2023-06-01';body={model:p.model,max_tokens:650,system:SYSTEM,messages:[{role:'user',content:prompt}]};
+ }
+ const r=await fetch(url,{method:'POST',headers,body:JSON.stringify(body),signal:AbortSignal.timeout(Math.min(remaining,providers.length>1?11000:22000))});
+ if(!r.ok){console.error('AI provider status',p.id,r.status);continue}
+ const result=await r.json();
+ let answer=p.id==='groq'?result.choices?.[0]?.message?.content:p.id==='gemini'?result.candidates?.[0]?.content?.parts?.filter(x=>!x.thought&&typeof x.text==='string').map(x=>x.text).join('\n'):result.content?.filter(x=>x.type==='text').map(x=>x.text).join('\n');
+ if(typeof answer!=='string'||!answer.trim())continue;
+ return res.status(200).json({text:answer.trim(),provider:p.id,label:p.label,model:p.model,usage:result.usage||result.usageMetadata});
+ }catch(e){console.error('AI provider unavailable',p.id,e.name)}
+}
+return res.status(502).json({error:'Los proveedores de IA no están disponibles'});
 }
