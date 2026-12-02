@@ -10,17 +10,17 @@ Cierre: 2 de diciembre de 2026, 16:00 (Lima). Entrega por https://hackcis.lat/eq
 ## Rúbrica
 Problema 20; prototipo 25; agentes IA 20; viabilidad 20; presentación 15.
 
-## Propuesta de PDF
-1. Portada y valor: vive tu futuro antes de elegirlo.
-2. Problema peruano y evidencia: transición educativa, acceso a orientación, presión económica.
-3. Solución y diferenciación: conversación, tres rutas, simulación y reflexión; competencia real.
-4. Evidencia de prototipo: capturas P01/P02, tres recomendaciones y ambos juegos.
-5. Agente y arquitectura: datos estructurados, memoria de exploración, IA, tarjetas, contingencia y privacidad.
-6. Viabilidad técnica y económica: escenarios de costo, límites gratuitos, modelo institucional propuesto.
-7. Piloto, métricas y siguientes pasos: orientación más informada, validación supervisada.
+## PDF preparado (7 láminas)
+1. Portada: Futura y propuesta de valor.
+2. Problemática: orientación vocacional en Perú.
+3. Propuesta: conocer, comparar y experimentar; Medicina y Redes.
+4. Viabilidad: antecedentes de orientación e inmersión; no son resultados propios.
+5. Escalabilidad: nuevas profesiones, WebXR y acceso desde navegador; caso Jexplore.
+6. Equipo ABCDream.
+7. Cierre y enlaces al prototipo y repositorio.
 
-## Video 58 segundos (propuesta)
-00–07 narrativa animada de Sara y preguntas; 07–12 portada real; 12–26 chat real; 26–43 clips reales de ambos simuladores; 43–53 recomendaciones con requisitos, duración y salidas; 53–58 cierre. No mostrar animación como si fuera una función real. Mostrar IA activa solo si la prueba de producción es exitosa.
+## Video demo (borrador de 58 segundos)
+Narrativa de Sara, descubrimiento de Futura, orientación conversacional, gameplay de Medicina y Redes y cierre de marca. El equipo prepara la voz definitiva. Las escenas narrativas son un recurso comunicativo y no representan funciones del prototipo. El alcance de las pruebas está en [VALIDACION.md](VALIDACION.md).
 
-## Pendiente antes del envío
-Completar pruebas, confirmar permisos de recursos, elaborar PDF y video, comprobar enlaces y acceso del jurado, entregar dentro del plazo. No realizar commits posteriores al cierre para la versión evaluada.
+## Antes del envío
+Verificar el archivo final de video y su audio, los enlaces del PDF, el acceso público al repositorio y el prototipo. Conservar Gemini como proveedor principal y utilizar Groq desde el selector si se alcanza la cuota. Confirmar permisos de recursos externos. Entregar dentro del plazo; no realizar commits posteriores al cierre para la versión evaluada. Este documento registra preparación, no confirma que la entrega se haya enviado.
