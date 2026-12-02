@@ -20,14 +20,16 @@ Elegir qué estudiar implica conocer los intereses, las habilidades, el costo de
 ## El prototipo
 | Componente | Alcance |
 |---|---|
-| Mentor vocacional | Gemini como proveedor principal, GPT-OSS 120B mediante Groq como respaldo; motor local de contingencia |
+| Mentor vocacional | Gemini como proveedor principal, GPT-OSS 120B mediante Groq como alternativa seleccionable; motor local sin API |
 | Catálogo | 40 caminos educativos con requisitos, duración, salidas y costos referenciales |
 | Perfiles | 10 estudiantes ficticios del reto |
 | Experiencias 3D | Redes y Cloud; Medicina y salud (maniquí de entrenamiento) |
 | Memoria | Historial y exploración por perfil en el navegador |
 | Recomendaciones | Rutas justificadas según contexto y tarjetas de juegos opcionales |
 
-El prototipo implementa estos componentes en código; las pruebas reales de proveedores y partidas completas deben registrarse antes de afirmar que están validados.
+## Evidencia funcional
+
+La demostración del equipo muestra conversación contextualizada con Gemini y gameplay de ambos simuladores. ABCDream confirma mediante pruebas manuales que el mentor recomienda carreras, recuerda experiencias y conserva el historial al recargar el navegador. El alcance y las comprobaciones adicionales se documentan en [VALIDACION.md](docs/VALIDACION.md). No se ha medido aún el impacto educativo con escolares.
 
 ## Demo rápida
 1. Abre [Futura](https://hackcis-manantial.vercel.app/orientador/).
@@ -37,7 +39,9 @@ El prototipo implementa estos componentes en código; las pruebas reales de prov
 5. Prueba un simulador, vuelve al chat y solicita orientación a partir de la experiencia.
 6. Consulta fuentes de becas e instituciones.
 
-El modo local, los juegos y el catálogo pueden explorarse sin activar IA. La demo pública aplica límites temporales por instancia del servidor, no una cuota global persistente; las cuotas de los proveedores siguen vigentes. Las demás experiencias que aparecen como futuras no son juegos disponibles.
+**Si aparece un límite de cuota o un error de Gemini:** selecciona Groq en el desplegable del chat y reintenta el mensaje. No es necesario modificar la configuración ni disponer de una clave propia. Si ambos proveedores no están disponibles, el botón Desactivar IA permite explorar el motor local; este último es complementario y no equivale al mentor generativo. Los simuladores siguen siendo independientes de las APIs.
+
+Los juegos y el catálogo pueden explorarse sin activar IA; el motor local está implementado, pero su comportamiento ante fallos no se ha validado completamente. La demo pública aplica límites temporales por instancia del servidor, no una cuota global persistente; las cuotas de los proveedores siguen vigentes. Las demás experiencias que aparecen como futuras no son juegos disponibles.
 
 ## Arquitectura
 ```mermaid
@@ -74,6 +78,10 @@ Importa este repositorio en Vercel, rama main, raíz del repositorio, Framework 
 Para explorar la interfaz local sin IA, sirve la raíz mediante un servidor HTTP estático (por ejemplo, `python -m http.server 8000`) y abre `http://localhost:8000/orientador/`. Internet y WebGL necesarios para las escenas.
 
 [Guía técnica](orientador/README.md) · [Pruebas de aceptación](docs/VALIDACION.md) · [Guía de entrega](docs/ENTREGA.md) · [Fuentes y viabilidad](docs/FUENTES-Y-VIABILIDAD.md)
+
+## Viabilidad y evolución
+
+El prototipo utiliza planes gratuitos de IA sujetos a cuotas; no se declara un costo de producción medido. Los juegos 3D se ejecutan en el navegador, sin llamadas al modelo durante la partida. La evolución propuesta contempla nuevas profesiones y adaptación progresiva a visores mediante WebXR, manteniendo el acceso web sin visor. La integración VR y un piloto escolar son trabajo futuro, no funciones actuales. Consulta [fuentes y escenarios de viabilidad](docs/FUENTES-Y-VIABILIDAD.md).
 
 ## Privacidad y limitaciones
 Solo datos ficticios. No introducir datos personales reales de menores. Si se activa el mentor, el contexto pertinente se transmite al proveedor configurado. El historial local no es una cuenta segura ni sincroniza dispositivos. Salarios históricos, pensiones aproximadas, becas sujetas a convocatoria y oferta educativa parcial. La práctica médica no es formación clínica. No hay evaluación psicométrica validada ni garantía de empleo.
