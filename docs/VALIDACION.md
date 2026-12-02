@@ -37,6 +37,10 @@ El equipo ABCDream confirma el 02/12/2026 que el mentor responde, recuerda exper
 
 **Balance funcional:** conversación con Gemini observada; recomendaciones, memoria de experiencias y persistencia tras recargar confirmadas por el equipo; gameplay de ambos simuladores observado. Las comprobaciones adicionales de la matriz precisan el alcance de la evidencia, no constituyen fallos detectados ni una tasa de éxito de producción.
 
+## Comprobación estática del catálogo
+
+Revisión del JSON del repositorio, 02/12/2026: 40 registros de carreras con 40 identificadores distintos y 10 perfiles con 10 identificadores distintos. El archivo se puede interpretar como JSON. Esta comprobación estructural no certifica exactitud de datos, calidad de recomendaciones ni funcionamiento de la API.
+
 ## Disponibilidad y contingencia
 
 - E02 acredita que la cuota gratuita diaria de Gemini llegó a su límite en el período mostrado; no acredita cuánto queda hoy.
